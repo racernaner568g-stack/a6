@@ -303,7 +303,7 @@
           <p>VogueGarment is a premier editorial platform dedicated to haute couture, Parisian silk organza draping, Lesage hand embroidery, and red carpet eveningwear.</p>
           <p style="margin-top: 1rem; color: var(--accent-magenta);">
             📍 181 Mercer Street, New York, NY 10012, United States<br>
-            📞 +1-888-777-5845
+            📞 +1-888-882-8591
           </p>
         </div>
         <div class="footer-col">
